@@ -1,5 +1,4 @@
 [
-
   {
     "Author": "Karlin",
     "Name": "PvPSelector",
@@ -27,7 +26,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "0.6.0.1",
+    "AssemblyVersion": "1.0.0.0",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -38,9 +37,12 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/KodakkuAssist/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/KodakkuAssist/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/KodakkuAssist/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.0/KodakkuAssist-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.0/KodakkuAssist-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.0/KodakkuAssist-1.0.0.0.zip",
+    "TestingAssemblyVersion": "1.0.0.0",
+    "LastUpdate": 1796114102,
+    "Changelog": ""
   },
   {
     "Author": "XiYu",
@@ -50,7 +52,11 @@
     "AssemblyVersion": "3.0.8.9",
     "RepoUrl": "",
     "ApplicableVersion": "any",
-    "Tags": [ "Ring", "TargetAssist", "XiYu" ],
+    "Tags": [
+      "Ring",
+      "TargetAssist",
+      "XiYu"
+    ],
     "DalamudApiLevel": 15,
     "Testing": false,
     "InstalledFromUrl": null,
