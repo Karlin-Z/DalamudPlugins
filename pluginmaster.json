@@ -3,7 +3,7 @@
     "Author": "Karlin",
     "Name": "PvPSelector",
     "InternalName": "PvPSelector",
-    "AssemblyVersion": "2.1.9.19",
+    "AssemblyVersion": "2.1.9.20",
     "Description": "A plugin that allows you to select the enemy with the lowest currentHp in your range.",
     "ApplicableVersion": "any",
     "RepoUrl": "",
@@ -15,12 +15,16 @@
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
+    "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "PvP helper",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PvPSelector/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PvPSelector/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PvPSelector/latest.zip"
+    "TestingAssemblyVersion": "2.1.9.20",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/PvPSelector-v2.1.9.20/PvPSelector-2.1.9.20.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/PvPSelector-v2.1.9.20/PvPSelector-2.1.9.20.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/PvPSelector-v2.1.9.20/PvPSelector-2.1.9.20.zip",
+    "LastUpdate": 1796347003,
+    "Changelog": ""
   },
   {
     "Author": "Karlin",
