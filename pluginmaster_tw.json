@@ -3,7 +3,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.0.7",
+    "AssemblyVersion": "1.0.0.8",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -14,11 +14,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
     "Punchline": "A toy",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "1.0.0.7",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.7/KodakkuAssist-TW-1.0.0.7.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.7/KodakkuAssist-TW-1.0.0.7.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.7/KodakkuAssist-TW-1.0.0.7.zip",
-    "LastUpdate": 1796297788,
+    "TestingAssemblyVersion": "1.0.0.8",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-TW-1.0.0.8.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-TW-1.0.0.8.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-TW-1.0.0.8.zip",
+    "LastUpdate": 1796366903,
     "Changelog": ""
   }
 ]
