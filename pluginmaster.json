@@ -47,30 +47,5 @@
     "TestingAssemblyVersion": "1.0.0.7",
     "LastUpdate": 1796297786,
     "Changelog": ""
-  },
-  {
-    "Author": "XiYu",
-    "Name": "PixelPerfectEx",
-    "Description": "A plugin that allows you to draw ring and line on player or target.",
-    "InternalName": "PixelPerfectEx",
-    "AssemblyVersion": "3.0.8.9",
-    "RepoUrl": "",
-    "ApplicableVersion": "any",
-    "Tags": [
-      "Ring",
-      "TargetAssist",
-      "XiYu"
-    ],
-    "DalamudApiLevel": 15,
-    "Testing": false,
-    "InstalledFromUrl": null,
-    "Punchline": "hit box",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PixelPerfectEx/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PixelPerfectEx/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/raw/main/plugins/PixelPerfectEx/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdated": "1618843696"
   }
 ]
