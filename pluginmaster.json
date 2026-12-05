@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.0.8",
+    "AssemblyVersion": "1.0.1.0",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-1.0.0.8.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-1.0.0.8.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.0.8/KodakkuAssist-1.0.0.8.zip",
-    "TestingAssemblyVersion": "1.0.0.8",
-    "LastUpdate": 1796366902,
-    "Changelog": ""
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.0/KodakkuAssist-1.0.1.0.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.0/KodakkuAssist-1.0.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.0/KodakkuAssist-1.0.1.0.zip",
+    "TestingAssemblyVersion": "1.0.1.0",
+    "LastUpdate": 1796463919,
+    "Changelog": "- 伤害统计悬浮窗改用可扩展主题体系（内置 Kagerou 主题），更新发光职业图标与底部模式切换，新增统计范围设置及极限技独立统计\n- 修复标题/选人界面进入录像回放时血条为空、背景音乐叠加、界面下层覆盖层未生效及 PvP 录像崩溃问题\n- 修复录像回放中死亡统计缺失、重新挑战未重置战斗及护盾计时异常问题\n- 修复 DX11 覆盖层在窗口缩放时失效的问题\n- 调整工具箱页签分组与技能记录悬浮窗默认设置，同步更新 EdgeTTS 组件"
   }
 ]
