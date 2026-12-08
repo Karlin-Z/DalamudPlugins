@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.1.1",
+    "AssemblyVersion": "1.0.1.2",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.1/KodakkuAssist-1.0.1.1.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.1/KodakkuAssist-1.0.1.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.1/KodakkuAssist-1.0.1.1.zip",
-    "TestingAssemblyVersion": "1.0.1.1",
-    "LastUpdate": 1796466678,
-    "Changelog": "- 修复伤害统计把亲信战友的伤害和治疗算在玩家头上，现在亲信单独成行显示\n- 修复选人画面播放录像时人物血条配色与游戏默认不一致"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.2/KodakkuAssist-1.0.1.2.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.2/KodakkuAssist-1.0.1.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.2/KodakkuAssist-1.0.1.2.zip",
+    "TestingAssemblyVersion": "1.0.1.2",
+    "LastUpdate": 1796739056,
+    "Changelog": "- 接管原生任务回顾按钮，点击直接打开独立录像窗口，并自动开启任务回顾开关\n- 窗口设置新增「随游戏界面隐藏」开关，时间轴、伤害统计、技能记录悬浮窗与快捷图标可分别控制\n- 快捷图标支持切换中键或 Ctrl + 左键拖动\n- 修复启用「置于界面下」时，零长度走位指路产生异常顶点导致同窗 ImGui 绘制丢失的问题"
   }
 ]
