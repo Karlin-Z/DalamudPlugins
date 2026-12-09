@@ -3,7 +3,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.1.5",
+    "AssemblyVersion": "1.0.1.6",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -14,11 +14,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
     "Punchline": "A toy",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "1.0.1.5",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.5/KodakkuAssist-TW-1.0.1.5.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.5/KodakkuAssist-TW-1.0.1.5.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.5/KodakkuAssist-TW-1.0.1.5.zip",
-    "LastUpdate": 1796797473,
-    "Changelog": "- 调试页的绘图列表与对象列表支持拆分为独立窗口"
+    "TestingAssemblyVersion": "1.0.1.6",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-TW-1.0.1.6.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-TW-1.0.1.6.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-TW-1.0.1.6.zip",
+    "LastUpdate": 1796798875,
+    "Changelog": "- 脚本开发 MCP 新增 get_action_info 工具，支持查询调试页技能表信息（中英文名、读条时间、效果范围、宽度、CastType 与 Omen 路径）"
   }
 ]
