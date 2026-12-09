@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.1.3",
+    "AssemblyVersion": "1.0.1.4",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.3/KodakkuAssist-1.0.1.3.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.3/KodakkuAssist-1.0.1.3.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.3/KodakkuAssist-1.0.1.3.zip",
-    "TestingAssemblyVersion": "1.0.1.3",
-    "LastUpdate": 1796741726,
-    "Changelog": "- 修复斗兽奇弈等部分副本无法自动录制录像的问题"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.4/KodakkuAssist-1.0.1.4.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.4/KodakkuAssist-1.0.1.4.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.4/KodakkuAssist-1.0.1.4.zip",
+    "TestingAssemblyVersion": "1.0.1.4",
+    "LastUpdate": 1796793536,
+    "Changelog": "- 回放控制栏与开发设置新增「回放绘制按真实时间计时」开关（不落盘，重载插件后重置），开启后回放中的绘制与脚本延迟回调不受暂停与倍速影响\n- 调试页技能信息表支持刷新与按英文名筛选"
   }
 ]
