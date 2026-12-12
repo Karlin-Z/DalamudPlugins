@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.1.6",
+    "AssemblyVersion": "1.0.2.0",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-1.0.1.6.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-1.0.1.6.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.1.6/KodakkuAssist-1.0.1.6.zip",
-    "TestingAssemblyVersion": "1.0.1.6",
-    "LastUpdate": 1796798874,
-    "Changelog": "- 脚本开发 MCP 新增 get_action_info 工具，支持查询调试页技能表信息（中英文名、读条时间、效果范围、宽度、CastType 与 Omen 路径）"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.0/KodakkuAssist-1.0.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.0/KodakkuAssist-1.0.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.0/KodakkuAssist-1.0.2.0.zip",
+    "TestingAssemblyVersion": "1.0.2.0",
+    "LastUpdate": 1797059856,
+    "Changelog": "- 全面升级为液态玻璃界面风格，涵盖主窗口、弹窗与各悬浮窗，支持背景毛玻璃、控件折射与过渡动效，更换为 Lucide 图标及 Inter + 思源黑体，主窗口侧栏支持收起\n- 新增「冰蓝」浅色主题；技能记录、伤害统计与时间轴悬浮窗支持「背景跟随主题」，自动适配浅/深底色光学与前景色\n- 重构游戏事件查看器：按事件类型分列展示，优化技能、读条、实体、连线、标记等排版，新增敌我阵营着色与筛选\n- 录像回放细分大型任务录制类型开关，修复标题界面回放时天气/时刻更新与开场动画问题"
   }
 ]
