@@ -3,7 +3,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.3",
+    "AssemblyVersion": "1.0.2.4",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -14,11 +14,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
     "Punchline": "A toy",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "1.0.2.3",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-TW-1.0.2.3.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-TW-1.0.2.3.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-TW-1.0.2.3.zip",
-    "LastUpdate": 1797155392,
-    "Changelog": "- 修复回放暂停时点进度条快进后自动播放、播放按钮与空格失效的问题\n- 恢复进度条右键精确跳转，倍速拉条上限记住胶囊手输值\n- 回放控制栏尺寸与字号跟随游戏界面缩放，改善低分辨率下占比过大"
+    "TestingAssemblyVersion": "1.0.2.4",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
+    "LastUpdate": 1797158097,
+    "Changelog": "- 修复回放快进或高倍速播放时，战斗对话队列溢出导致游戏崩溃的问题"
   }
 ]
