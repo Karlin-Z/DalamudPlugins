@@ -3,7 +3,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.4",
+    "AssemblyVersion": "1.0.2.5",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
@@ -14,11 +14,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
     "Punchline": "A toy",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "1.0.2.4",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.4/KodakkuAssist-TW-1.0.2.4.zip",
-    "LastUpdate": 1797158097,
-    "Changelog": "- 修复回放快进或高倍速播放时，战斗对话队列溢出导致游戏崩溃的问题"
+    "TestingAssemblyVersion": "1.0.2.5",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.5/KodakkuAssist-TW-1.0.2.5.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.5/KodakkuAssist-TW-1.0.2.5.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.5/KodakkuAssist-TW-1.0.2.5.zip",
+    "LastUpdate": 1797168629,
+    "Changelog": "- 修复部分设备 Windows TPM 服务异常（0x80284001）导致的设备验证失败，新增瞬时重试、72 小时本地授权宽限与重启恢复指引\n- 优化技能记录悬浮窗的命中边框效果，并修复图标超出圆角边界的问题"
   }
 ]
