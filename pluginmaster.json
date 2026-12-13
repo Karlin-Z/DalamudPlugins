@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.2",
+    "AssemblyVersion": "1.0.2.3",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.2/KodakkuAssist-1.0.2.2.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.2/KodakkuAssist-1.0.2.2.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.2/KodakkuAssist-1.0.2.2.zip",
-    "TestingAssemblyVersion": "1.0.2.2",
-    "LastUpdate": 1797143174,
-    "Changelog": "- 重构回放控制栏：接管原生回放控制栏并整合章节播控\n- 回放支持暂停时按 1.0x 预览角色动作，修复标题界面进入回放时的对象与状态读取\n- 优化调试页与界面细节：ActionTimeline 支持搜索选人与定位主视角，统一调试页与事件窗口底板样式及对象追踪状态"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-1.0.2.3.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-1.0.2.3.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.3/KodakkuAssist-1.0.2.3.zip",
+    "TestingAssemblyVersion": "1.0.2.3",
+    "LastUpdate": 1797155392,
+    "Changelog": "- 修复回放暂停时点进度条快进后自动播放、播放按钮与空格失效的问题\n- 恢复进度条右键精确跳转，倍速拉条上限记住胶囊手输值\n- 回放控制栏尺寸与字号跟随游戏界面缩放，改善低分辨率下占比过大"
   }
 ]
