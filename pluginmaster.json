@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.6",
+    "AssemblyVersion": "1.0.2.7",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.6/KodakkuAssist-1.0.2.6.zip",
-    "TestingAssemblyVersion": "1.0.2.6",
-    "LastUpdate": 1797224131,
-    "Changelog": "- 新增液态玻璃渲染效果（磨砂/透明两档），支持液滴控件动效、折射强度与鼠标辉光设置\n- 支持在「窗口布局」设置页为各悬浮窗单独配置渲染效果与折射强度（时间轴默认 20%），并优化为卡片式布局\n- 修复回放快速加载时跳过重置后实体生成包的问题"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
+    "TestingAssemblyVersion": "1.0.2.7",
+    "LastUpdate": 1797431993,
+    "Changelog": "- 液态玻璃支持窗外与副屏背景，可在设置中选择关闭、桌面壁纸或实时桌面\n- 优化脚本浏览界面渲染性能，大幅降低绘制耗时与列表卡顿\n- 修复透明度为 0 的 DX11 绘制图形与文字仍残留描边或黑框的问题"
   }
 ]
