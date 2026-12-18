@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.7",
+    "AssemblyVersion": "1.0.2.8",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.7/KodakkuAssist-1.0.2.7.zip",
-    "TestingAssemblyVersion": "1.0.2.7",
-    "LastUpdate": 1797431993,
-    "Changelog": "- 液态玻璃支持窗外与副屏背景，可在设置中选择关闭、桌面壁纸或实时桌面\n- 优化脚本浏览界面渲染性能，大幅降低绘制耗时与列表卡顿\n- 修复透明度为 0 的 DX11 绘制图形与文字仍残留描边或黑框的问题"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.8/KodakkuAssist-1.0.2.8.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.8/KodakkuAssist-1.0.2.8.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.8/KodakkuAssist-1.0.2.8.zip",
+    "TestingAssemblyVersion": "1.0.2.8",
+    "LastUpdate": 1797601187,
+    "Changelog": "- 录像回放：无重新挑战章节的多场连续战斗录像（如斗兽奇弈等）现在按战斗自动划分逻辑章节，并在进度条上标出每场战斗的进入战斗时刻\n- 录像回放：优化多战斗逻辑章节的上下章切换与章节下拉跳转，不影响常规高难录像的原有章节体验"
   }
 ]
