@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.10",
+    "AssemblyVersion": "1.0.2.11",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.10/KodakkuAssist-1.0.2.10.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.10/KodakkuAssist-1.0.2.10.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.10/KodakkuAssist-1.0.2.10.zip",
-    "TestingAssemblyVersion": "1.0.2.10",
-    "LastUpdate": 1797950874,
-    "Changelog": "- 修复录像章节列表与“每一把”列表编号、时长对不上的问题\n- 录像每一把的时长改为开战到团灭，不再包含休息时间\n- 录像中没有开战的空把不再列出\n- 录像时间超过一小时时统一显示为 时:分:秒"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
+    "TestingAssemblyVersion": "1.0.2.11",
+    "LastUpdate": 1798080161,
+    "Changelog": "- 修复部分附着在 Boss 身上的单位（如 M12S 的球）出现时，AddCombatant 与 StatusAdd 事件坐标错误的问题"
   }
 ]
