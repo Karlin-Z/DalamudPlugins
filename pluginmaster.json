@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.11",
+    "AssemblyVersion": "1.0.2.12",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.11/KodakkuAssist-1.0.2.11.zip",
-    "TestingAssemblyVersion": "1.0.2.11",
-    "LastUpdate": 1798080161,
-    "Changelog": "- 修复部分附着在 Boss 身上的单位（如 M12S 的球）出现时，AddCombatant 与 StatusAdd 事件坐标错误的问题"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.12/KodakkuAssist-1.0.2.12.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.12/KodakkuAssist-1.0.2.12.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.12/KodakkuAssist-1.0.2.12.zip",
+    "TestingAssemblyVersion": "1.0.2.12",
+    "LastUpdate": 1798199595,
+    "Changelog": "- 录像播放卡片的设置菜单新增「显示完整进度条」，勾选后会额外显示整个录像的进度条，可直接点击跳转到任意位置（插件重载后恢复为关闭）"
   }
 ]
