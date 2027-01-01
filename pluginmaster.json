@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.15",
+    "AssemblyVersion": "1.0.2.16",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon-ski.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
-    "TestingAssemblyVersion": "1.0.2.15",
-    "LastUpdate": 1798784242,
-    "Changelog": "- DX11 绘制的线宽改为按显示器分辨率换算，1080p、2K、4K 下粗细观感一致，拖动窗口大小不影响\n- 视角拉远后，箭头、位移、视线躲避等线条和图形描边不再细到看不清\n- 最低线宽默认值由 2 调整为 3，已保存过设置的保持原值，可在绘制设置中修改\n- 高分辨率下战斗绘制的线和圆环会比之前粗，如不习惯可自行调细"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-1.0.2.16.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-1.0.2.16.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.16/KodakkuAssist-1.0.2.16.zip",
+    "TestingAssemblyVersion": "1.0.2.16",
+    "LastUpdate": 1798788636,
+    "Changelog": "- 修复地面有浮雕纹理时，图形描边附近出现零散亮点的问题\n- DX11 的直线、箭头加宽并柔化边缘，位移、视线躲避的线条改为同样画法，中间加亮、外缘加深，更容易看清\n- ImGui 勾边宽度改为按显示器分辨率换算，2K、4K 下不再偏细，视线躲避箭头的粗细随勾边宽度变化\n- 2K、4K 下如果之前调高过最低线宽或勾边宽度，更新后线条会偏粗，可在绘制设置中调低"
   }
 ]
