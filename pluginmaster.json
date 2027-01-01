@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.14",
+    "AssemblyVersion": "1.0.2.15",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -41,11 +41,11 @@
     "Punchline": "A toy",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon-ski.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
-    "TestingAssemblyVersion": "1.0.2.14",
-    "LastUpdate": 1798777825,
-    "Changelog": "- 新增滑雪可达鸭临时主题，更换悬浮按钮、默认主题背景与插件图标\n- 提高默认主题背景图的清晰度"
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.15/KodakkuAssist-1.0.2.15.zip",
+    "TestingAssemblyVersion": "1.0.2.15",
+    "LastUpdate": 1798784242,
+    "Changelog": "- DX11 绘制的线宽改为按显示器分辨率换算，1080p、2K、4K 下粗细观感一致，拖动窗口大小不影响\n- 视角拉远后，箭头、位移、视线躲避等线条和图形描边不再细到看不清\n- 最低线宽默认值由 2 调整为 3，已保存过设置的保持原值，可在绘制设置中修改\n- 高分辨率下战斗绘制的线和圆环会比之前粗，如不习惯可自行调细"
   }
 ]
