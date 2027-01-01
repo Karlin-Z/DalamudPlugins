@@ -30,7 +30,7 @@
     "Author": "Karlin",
     "Name": "KodakkuAssist",
     "InternalName": "KodakkuAssist",
-    "AssemblyVersion": "1.0.2.13",
+    "AssemblyVersion": "1.0.2.14",
     "Description": "A toy.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -40,12 +40,12 @@
     "LoadPriority": 0,
     "Punchline": "A toy",
     "AcceptsFeedback": true,
-    "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon.png",
-    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.13/KodakkuAssist-1.0.2.13.zip",
-    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.13/KodakkuAssist-1.0.2.13.zip",
-    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.13/KodakkuAssist-1.0.2.13.zip",
-    "TestingAssemblyVersion": "1.0.2.13",
-    "LastUpdate": 1798645206,
-    "Changelog": "- 修复录像相关特征码在部分旧版客户端下的兼容性问题"
+    "IconUrl": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/plugins/KodakkuAssist/icon-ski.png",
+    "DownloadLinkInstall": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
+    "DownloadLinkTesting": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
+    "DownloadLinkUpdate": "https://github.com/Karlin-Z/DalamudPlugins/releases/download/KodakkuAssist-v1.0.2.14/KodakkuAssist-1.0.2.14.zip",
+    "TestingAssemblyVersion": "1.0.2.14",
+    "LastUpdate": 1798777825,
+    "Changelog": "- 新增滑雪可达鸭临时主题，更换悬浮按钮、默认主题背景与插件图标\n- 提高默认主题背景图的清晰度"
   }
 ]
